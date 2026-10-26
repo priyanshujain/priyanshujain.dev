@@ -182,3 +182,23 @@ h4.flex-l > .tertiary-text-color {
 .site-footer .flex > a:last-child {
   margin-right: 0;
 }
+
+.paper td a {
+  color: var(--color-bright-crimson);
+}
+
+.paper th,
+.paper td {
+  line-height: 1.5;
+}
+
+.paper code {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.85em;
+}
+
+.paper h3 {
+  font-family: var(--font-serif);
+  font-size: 2.4rem;
+  font-weight: 600;
+}

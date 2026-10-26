@@ -115,6 +115,15 @@ const Writing = (props) => {
               <div className="mt10">
                 <a
                   className="primary-text-color ma0 pa0 f5 mr6 fw-bold"
+                  href="/writings/cheating-behaviors-in-agents-on-impossible-tasks"
+                >
+                  <h4 className="f3 ma0 flex-l justify-between">
+                    <p className="left fit-content">Cheating behaviors in agents on impossible tasks</p>
+                    <p className="tertiary-text-color tl">Oct 24, 2026</p>
+                  </h4>
+                </a>
+                <a
+                  className="primary-text-color ma0 pa0 f5 mr6 fw-bold"
                   href="/writings/bounded-contexts-for-testing-ai-agents"
                 >
                   <h4 className="f3 ma0 flex-l justify-between">

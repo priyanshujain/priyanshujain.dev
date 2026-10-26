@@ -29,8 +29,8 @@ const Index = (props) => {
               </span>
               <br />
               <p className="f4 f3-ns sig-grey">
-              I am pjay, a software developer and an advocate for
-              technology-driven impact. I sometimes{" "}
+              I am pjay, a software developer working on software correctness. I
+              sometimes{" "}
               <a href="/writings">write</a> about software, philosophy, and
               sports.
               <br />I welcome emails at{" "}
@@ -48,7 +48,7 @@ const Index = (props) => {
                 LinkedIn
               </a>{" "}
               and
-              <a href="https://github.com" target="_blank">
+              <a href="https://github.com/priyanshujain" target="_blank">
                 {" "}
                 Github
               </a>
@@ -56,82 +56,44 @@ const Index = (props) => {
               </p>
               <h4 className="f3 sig-blue">Programmer</h4>
               <p className="f4 f3-ns sig-grey">
-              For a brief period I was doing research in the field of matching
-              algorithms and wrote two papers on applications of matching
-              algorithms in healthcare(organ exchanges).
+              I am currently working on using AI to adopt formal verification
+              in software. I built{" "}
+              <a href="https://sanderling.dev" target="_blank">
+                Sanderling
+              </a>
+              , a property-based testing framework, and recently spoke about
+              property testing at{" "}
+              <a
+                href="https://fossunited.org/c/indiafoss/2026/cfp/84efmkj2n3"
+                target="_blank"
+              >
+                IndiaFOSS
+              </a>
+              .
               <br />
-              In the past, my research has been applied in developing document
-              parsing algorithms(resumes) and auditing systems for international
-              payments(rate markup calculations).
+              <br />
+              In AI research, I studied{" "}
+              <a href="/writings/cheating-behaviors-in-agents-on-impossible-tasks">
+                cheating behaviors in agents on impossible tasks
+              </a>{" "}
+              and currently work on{" "}
+              <a href="https://github.com/priyanshujain/neural-interp" target="_blank">
+                neural network interpretability
+              </a>
+              .
               <br />
               <br />
-              Over the years, I've co-founded a startup, navigated the ups and
-              downs of the startup world, and built products spanning financial
-              software, payment platforms, and cloud infrastructure.
-              <br />I currently work at{" "}
+              Earlier I did research on matching algorithms and wrote two papers
+              on their applications in healthcare (organ exchanges). I
+              co-founded Spotlight, a fintech startup, where we reverse
+              engineered the spread banks charge on FX transactions and built a
+              proprietary algorithm for it. I have built products across
+              financial software, payments and cloud infrastructure, and I also
+              help{" "}
               <a href="https://okcredit.in" target="_blank">
                 OkCredit
               </a>{" "}
-              {` `}
-              where I work as Principal Engineer and responsible for backend,
-              security and infrastructure things.
-              <br />
-              <br />I am a big fan of open source. I build and maintain a few
-              open source projects :-
-              </p>
-              <ul
-                className="f4 f3-ns sig-grey"
-                style={{
-                  marginTop: "8px",
-                }}
-              >
-                <li>
-                  <a href="https://actualize.live" target="_blank">
-                    Actualize
-                  </a>{" "}
-                  - World's simplest lifestyle navigator through daily habits
-                  and reflections
-                </li>
-                <li>
-                  <a href="https://ossbox.org" target="_blank">
-                    OSSBOX
-                  </a>{" "}
-                  - A box of free open source tools for everyone's need (WIP)
-                </li>
-                <li>
-                  <a href="https://playtogether.in" target="_blank">
-                    PlayTogether
-                  </a>{" "}
-                  - A sports platform for underprivileged athletes to crowdfund
-                  for training expenses
-                </li>
-                <li>
-                  <a href="https://besttogether.in" target="_blank">
-                    BestTogether
-                  </a>{" "}
-                  - Loneliness support group/platform started during COVID
-                  pandemic (looking for volunteers to help organize sessions)
-                </li>
-              </ul>
-              <p className="f4 f3-ns sig-grey">
-              <br />I identify myself as a software philosopher and always ponder
-              about the complexity of software systems and what makes a software
-              great. I have this{" "}
-              <a
-                href="https://docs.google.com/document/d/1mi8WUGGw0D3kW8AQZY4ThVncu1cFFQVj3O1hnr2SdnI/edit?usp=sharing"
-                target="_blank"
-              >
-                live document
-              </a>{" "}
-              where I keep adding my thoughts on ideal software systems. Feel
-              free to comment your thoughts too. I believe that every tool,
-              programming language, and framework is just that—a tool. The best
-              software doesn't get bogged down in the specifics of the tools it
-              uses. Instead, it focuses on solving the actual problem at hand.
-              Tools should serve the software, not the other way around. This is
-              why companies like Basecamp have thrived—they use simple,
-              well-understood tools to solve real problems, rather than chasing
-              the latest trends or technologies.
+              with backend platform and cloud infrastructure work.
               </p>
               <h4 className="f3 sig-blue">Athlete</h4>
               <p className="f4 f3-ns sig-grey">
